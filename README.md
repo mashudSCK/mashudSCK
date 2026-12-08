@@ -30,7 +30,7 @@ Away from the keyboard, you'll find me riding my MTB—and occasionally figuring
 
 | Project | The idea behind it | Built with |
 | :--- | :--- | :--- |
-| **[DeAlghorithm](https://github.com/mashudSCK/DeAlghorithm)** | Help people step out of repetitive app use and make room for more intentional choices. **MVP in development.** | Kotlin · Jetpack Compose |
+| **[Expense Tracker](https://github.com/mashudSCK/expense-tracker)** | Track daily spending in pesos, dollars, and euros, with automatic conversion to Philippine pesos. | PHP · CodeIgniter 4 · MySQL · Bootstrap |
 | **[Sulyap](https://github.com/mashudSCK/sulyap)** | A brief conversation with someone new. A real-time chat project built around fleeting, anonymous encounters. | Node.js · Express · Socket.IO |
 | **[Personal Portfolio](https://github.com/mashudSCK/PersonalPortfolio)** | A home for my work, with thoughtful interactions, accessible navigation, and light and dark themes. | HTML · CSS · JavaScript |
 
@@ -39,7 +39,6 @@ Away from the keyboard, you'll find me riding my MTB—and occasionally figuring
 
 - [PSITS Clearance Management System](https://github.com/mashudSCK/PSITS-Clearance-Management-System)
 - [Weather Tracker Dashboard](https://github.com/mashudSCK/weather-tracker-dashboard)
-- [Expense Tracker](https://github.com/mashudSCK/expense-tracker)
 - [Browse all repositories](https://github.com/mashudSCK?tab=repositories)
 
 </details>
@@ -47,7 +46,7 @@ Away from the keyboard, you'll find me riding my MTB—and occasionally figuring
 ### Currently stretching my skills
 
 - **Web development** — connecting responsive interfaces with useful backend services.
-- **Android development** — learning Kotlin and Jetpack Compose through DeAlghorithm.
+- **Android development** — learning Kotlin and Jetpack Compose.
 - **Game development** — exploring Godot, simulation systems, and the design of rewarding exploration.
 - **UI/UX** — finding the balance between simplicity, accessibility, and expressive details.
 
